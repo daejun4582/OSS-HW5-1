@@ -1,0 +1,70 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #f8f9fa;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+/* 공통 스타일 */
+.navbar-brand {
+  font-weight: 700;
+}
+
+/* 카드/테이블 여백 조정 */
+.table td,
+.table th {
+  vertical-align: middle;
+}
+
+.book-card {
+  transition: transform 0.2s;
+}
+
+.book-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.modal-header {
+  background-color: #212529;
+  color: white;
+}
+
+/* RWD: phone 우선 (<=576px) */
+@media (max-width: 576px) {
+  h1.h3 {
+    font-size: 1.1rem;
+  }
+
+  .navbar-brand {
+    font-size: 1rem;
+  }
+
+  .table {
+    font-size: 0.875rem;
+  }
+
+  .btn {
+    padding: 0.4rem 0.6rem;
+  }
+}
+
+/* RWD: desktop (>=992px) */
+@media (min-width: 992px) {
+  main.container {
+    max-width: 960px;
+  }
+
+  .table {
+    font-size: 1rem;
+  }
+}
+
